@@ -16,3 +16,9 @@ Open `immersive.html` in a browser to enter the experience.
 Open `ai-instructions.md` to brief agents working in this node.
 
 **Signature: belentani.eu · noiacore.com**
+
+
+## 🌌 Módulo Integrado BELENTANI MAX+ (Tutor IA, Voz Humana y Terminal Win)
+- **Tutor IA Adaptativo**: Asistencia pedagógica y técnica integrada.
+- **Voz Humana de Artista**: Síntesis de voz con perfil Belentani (andrógino sutil, close-mic, -14 LUFS).
+- **Terminal Windows 11 Simulada**: Interfaz de comandos interactiva integrada.
